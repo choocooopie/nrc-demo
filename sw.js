@@ -1,4 +1,4 @@
-const CACHE = 'nrc-demo-shell-v5';
+const CACHE = 'nrc-demo-shell-v6';
 const FILES = [
   './', './index.html', './manifest.webmanifest',
   './assets/icon.png', './assets/avatar.png', './assets/home-campaign.jpg',
