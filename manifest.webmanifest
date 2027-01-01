@@ -1,0 +1,15 @@
+{
+  "id": "./",
+  "name": "Nike Run Club",
+  "short_name": "Nike Run Club",
+  "lang": "ko-KR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f4f4f4",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "assets/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
